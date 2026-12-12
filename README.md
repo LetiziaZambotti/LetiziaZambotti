@@ -16,6 +16,7 @@ Python · R · SQL (basic) · Excel · LaTeX
 
 ## Interests
 Data quality, financial analysis and valuation, and reliable ways to use LLMs for document work.
+
 Figure skating: competed at international level, medallist at the Italian Championships, and later coached young athletes.
 
 ## Contact
