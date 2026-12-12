@@ -1,16 +1,22 @@
-## Hi there 👋
+# Letizia Fabiana Zambotti
 
-<!--
-**LetiziaZambotti/LetiziaZambotti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Banking professional in internal audit, with a background in business risk management and data governance. Italian and German citizen, working in German and English between Austria and Switzerland.
 
-Here are some ideas to get you started:
+## What I do
+- **Internal audit** at BTV Vier Länder Bank: each audit covers a different part of the bank, from how credit is granted to how capital is calculated and reported.
+- **Risk reporting and data governance** at Credit Suisse Trust in Zurich: monthly risk reporting for the Chief Risk Officer through the firm's wind-down and sale, plus data-quality and reporting-automation work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- MSc Banking and Finance, University of Innsbruck, with an exchange semester at HEC Lausanne.
+- Master's thesis: an empirical study of how investor attention shapes retail investors' preferences across NYSE-listed stocks (Python: panel data, portfolio sorts, factor regressions).
+- Level I Candidate in the CFA Program.
+
+## Tools
+Python · R · SQL (basic) · Excel · LaTeX
+
+## Interests
+Data quality, financial analysis and valuation, and reliable ways to use LLMs for document work.
+Figure skating: competed at international level, medallist at the Italian Championships, and later coached young athletes.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/letizia-zambotti)
