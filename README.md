@@ -19,5 +19,8 @@ Data quality, financial analysis and valuation, and reliable ways to use LLMs fo
 
 Figure skating: competed at international level, medallist at the Italian Championships, and later coached young athletes.
 
+## Project
+[Fact-checked document generation with LLMs](https://github.com/LetiziaZambotti/fact-checked-llm-workflow) – a method for producing tailored documents with an LLM without invented facts.
+
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/letizia-zambotti)
